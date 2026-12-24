@@ -1,12 +1,13 @@
 <!DOCTYPE html>
 <html lang="zh-Hant"><head><meta charset="utf-8">
 <title>卡諾國家銀行</title>
-<meta name="description" content="卡諾國家銀行 National Bank of Canal：虛構世界「文明區域」14種貨幣的每日參考匯率、走勢圖與換算，有中文、英文與托拉語。">
+<meta name="description" content="虛構世界「文明區域」14種貨幣的每日參考匯率、走勢圖與換算。">
 <link rel="canonical" href="https://xavier71212.github.io/canal-national-bank/">
+<link rel="alternate" hreflang="zh-Hant" href="https://xavier71212.github.io/canal-national-bank/"><link rel="alternate" hreflang="en" href="https://xavier71212.github.io/canal-national-bank/en/"><link rel="alternate" hreflang="x-default" href="https://xavier71212.github.io/canal-national-bank/">
 <link rel="icon" type="image/svg+xml" href="logo.svg">
 <link rel="apple-touch-icon" href="icon.png">
 <meta property="og:type" content="website"><meta property="og:site_name" content="卡諾國家銀行"><meta property="og:title" content="卡諾國家銀行 National Bank of Canal">
-<meta property="og:description" content="卡諾國家銀行 National Bank of Canal：虛構世界「文明區域」14種貨幣的每日參考匯率、走勢圖與換算，有中文、英文與托拉語。"><meta property="og:url" content="https://xavier71212.github.io/canal-national-bank/"><meta property="og:image" content="https://xavier71212.github.io/canal-national-bank/cover.png">
+<meta property="og:description" content="虛構世界「文明區域」14種貨幣的每日參考匯率、走勢圖與換算。"><meta property="og:url" content="https://xavier71212.github.io/canal-national-bank/"><meta property="og:image" content="https://xavier71212.github.io/canal-national-bank/cover.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;700;900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700;8..60,900&display=swap">
@@ -14,7 +15,7 @@
 :root{color-scheme:light;--teal:#18535c;--deep:#103d44;--on:#fff;--on2:#c9dcde;--brass:#e2bf66;--bg:#fff;--ink:#14211f;--mute:#566566;--line:#cfd8d8;--soft:#edf2f2;--link:#18535c;--err:#a03325}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--teal:#15474f;--deep:#0b2a2f;--bg:#0d1719;--ink:#eaf1f0;--mute:#9fb1b2;--line:#2b3b3d;--soft:#152326;--link:#9fd0d6;--err:#f0a196}}
 :root[data-theme=dark]{color-scheme:dark;--teal:#15474f;--deep:#0b2a2f;--bg:#0d1719;--ink:#eaf1f0;--mute:#9fb1b2;--line:#2b3b3d;--soft:#152326;--link:#9fd0d6;--err:#f0a196}
-*{box-sizing:border-box;min-width:0}html{scroll-padding-top:12px}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:52px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Tora Serif","Source Serif 4","Noto Serif TC","Songti TC","PMingLiU",Georgia,serif;font-variant-numeric:tabular-nums lining-nums;overflow-x:hidden}
 h1,h2,h3,p{margin:0}h1,h2,h3{font-weight:700;line-height:1.25}h2{font-size:clamp(24px,3.4vw,32px)}
 a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}[hidden]{display:none!important}
@@ -27,8 +28,8 @@ select,.in{width:100%;min-height:46px;padding:9px 12px;border:1px solid var(--mu
 </style>
 </head><body>
 <style>
-.top{background:var(--deep);color:var(--on2);font-size:14px}.top .w{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:42px}
-.top a{color:#fff;font-weight:700;text-decoration:none;white-space:nowrap;padding:9px 0}.lg{display:flex;align-items:center;gap:12px}#langs{display:flex}#langs button{border:0;background:none;padding:8px 7px;min-height:42px}#langs [aria-pressed=true]{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+.top{background:var(--deep);color:var(--on2);font-size:14px;position:-webkit-sticky;position:sticky;top:0;z-index:6}.top .w{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:42px}
+.top a{color:#fff;font-weight:700;text-decoration:none;white-space:nowrap;padding:9px 0}.lg{display:flex;align-items:center;gap:12px}#langs{display:flex;align-items:center}#langs svg{width:17px;height:17px;flex:none;margin-right:3px}@media(max-width:400px){#clock{display:none}.top .w{justify-content:flex-end!important}}#langs button{border:0;background:none;padding:8px 7px;min-height:42px}#langs [aria-pressed=true]{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
 @media(max-width:480px){#clock i,:root:not([lang^=zh]) #clock{display:none}:root:not([lang^=zh]) .top .w{justify-content:flex-end}}#clock i{font-style:normal}
 .hero{background:var(--teal);color:var(--on);position:relative;overflow:hidden}
 .hero .w{position:relative}.hl{padding-block:22px 18px}
@@ -53,7 +54,7 @@ select,.in{width:100%;min-height:46px;padding:9px 12px;border:1px solid var(--mu
 <div class="top"><div class="w"><span id="clock"></span><span class="lg"><span id="langs" role="group" aria-label="Language"></span><a href="#admin" id="toadmin">管理員登入</a></span></div></div>
 <header class="hero"><div class="w hg"><i class="vl"></i><div class="hl">
 <a class="brand" href="#home"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="47" fill="none" stroke="#fff" stroke-width="6"/><path fill="#fff" d="M50 12 68 41H86V59H68L50 88 32 59H14V41H32Z"/><path stroke="var(--teal)" stroke-width="8" d="M50 6V94M8 50H92"/></svg><span><h1 data-t="name">卡諾國家銀行</h1><small id="sub">National Bank of Canal</small></span></a>
-<div id="pubhero"><div class="pair"><select id="h-cur" aria-label="貨幣"></select><span data-t="vs">兌</span><select id="h-base" aria-label="計價貨幣"></select></div>
+<div id="pubhero"><div class="pair"><select id="h-cur" data-al="cur" aria-label="貨幣"></select><span data-t="vs">兌</span><select id="h-base" data-al="base" aria-label="以哪種貨幣計價"></select></div>
 <div class="big"><strong id="h-rate">—</strong><span id="h-chg"></span></div>
 <div id="chart" role="img"></div><div class="rng" id="rng" role="group"></div></div></div>
 <aside class="hr" id="movers"></aside></div>
@@ -62,7 +63,7 @@ select,.in{width:100%;min-height:46px;padding:9px 12px;border:1px solid var(--mu
 <div id="note" hidden><div class="w"></div></div>
 <noscript><p class="w">請開啟 JavaScript 以查看匯率。Please turn on JavaScript to see the rates.</p></noscript>
 <main id="pub">
-<nav class="nav" aria-label="頁面內容"><div class="w"><a href="#rates" data-t="rates">今日參考匯率</a><a href="#convert" data-t="conv">換算</a><a href="#cross" data-t="cross">交叉匯率</a><a href="#notices" data-t="news">市場公告</a><a href="#about" data-t="about">匯率怎麼決定</a></div></nav>
+<nav class="nav" data-al="name" aria-label="卡諾國家銀行"><div class="w"><a href="#rates" data-t="rates">今日參考匯率</a><a href="#convert" data-t="conv">換算</a><a href="#cross" data-t="cross">交叉匯率</a><a href="#notices" data-t="news">市場公告</a><a href="#about" data-t="about">匯率怎麼決定</a></div></nav>
 <style>
 section{padding-block:clamp(30px,4.5vw,56px)}.hint{margin-top:4px}.sh{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:end;margin-bottom:16px}.ctl{display:flex;flex-wrap:wrap;gap:12px;flex:0 1 520px}.ctl label{flex:1 1 200px;font-size:14px;font-weight:700}.ctl .in,.ctl select{margin-top:3px;font-weight:400}
 table{border-collapse:collapse;width:100%}th{font-size:14px;font-weight:700;color:var(--mute);text-align:left;padding:8px 10px;border-bottom:2px solid var(--ink);vertical-align:bottom}th.num{text-align:right}td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
@@ -144,7 +145,7 @@ function mkEngine(cfg,events){
   return{rate,w,EV,base}}
 
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],E_=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const ADMIN_URL='https://claude.ai/artifact/YYF35gqv6fzBhLEqKt6Qpa';
+const ADMIN_URL='https://claude.ai/artifact/YYF35gqv6fzBhLEqKt6Qpa',LURL={zh:'/canal-national-bank/',en:'/canal-national-bank/en/',tora:'/canal-national-bank/tora/'}; // LURL：公開版三種語言的網址，由 tools/build_site.py 填入
 /* ---------- 貨幣與使用地區 ---------- */
 const CN={CNF:['卡諾法郎','Canal Franc','Ķǎṅǎł Ƒřǎṅķ'],FLD:['伏流元','Flow Dollar','Ƒłʊłʊďɔłǎř'],VND:['沃諾元','Vouno Dollar','Ṽůṅőřő Ďɔłǎř'],FHL:['法羅','Pharo','Ƒǎřő'],ISL:['伊絲拉元','Islas Dollar','Įşłǎşřő Ďɔłǎř'],SKL:['雪克朗','Snow Krona','Ƀłįʒ Ķřőṅǎ'],ZLT:['索羅托利亞','Zolotoria','Żőłőŧőřįǎ'],KLD:['科拉達（貨幣）','Koilada (currency)','Ķőįłǎďǎ'],AMB:['阿貓幣','Amao Coin','Ǎṁǎů Ʒǎʃƥɛç'],BRP:['布魯哈披索','Bruja Peso','Ƀřůħǎ Ƥėşő'],APR:['阿帕提里亞爾','Apati Rial','Ǎƥǎŧį Řįǎł'],FBD:['凡蓓元','Phiabac Dollar','Ƒįǎƀǎķ Ďɔłǎř'],RHD:['雷哈根多西','Rayhagen Dosi','Řǎįħǎğėṅ Ďőşį'],STD:['薩圖曼多西','Saturman Dosi','Şǎŧůřṁǎṅ Ďőşį']};
 const NI=['北島','North Island','Ṅɔřďɔŧįřǎ'],ni=(a,b,c)=>[`北島（${a}）`,`North Island (${b})`,`${NI[2]} (${c})`];
@@ -173,7 +174,7 @@ a1:'Ṁėřķǎþ',a1p:'Ṁėřķǎþ ṁʊşőṅǎŧǎ ƒǎç. Ƀæŋķő ğǎ
 foot:'Ƀæŋķő Ķǎṅǎłğǎ ʃɛ. Ŧė ƀæŋķő Ķǎṅǎł Ƒřǎṅķŧǎ ƒǎç. Ṽǎřőł ʒɛ ħįřő ƀæŋķőṅǎ ƒǎṅŧǎż ʃɛ. Ŧė ṁʊşőṅǎ ʒǎʃ ŧřů ňő ʃɛ.',r:[['30','30 ďįł'],['90','90 ďįł'],['0','Ƥɔł']],st:(n,d)=>`<b>Ṅɔṁ ${n}</b> · ${d}`,rsub:'Ṁʊşő ňɛṽṅǎ ğǎł ďįłğǎ ṽɛṅ. 00:00 UGT.',rh:c=>c,vsy:'ŷėʃǎðɛ',same:'Şǎṁǎ',mov:'Ʃǎňĵįłʊ ṁėłṅǎ ŧėďįł',none:'Ŧėħǎřő ṁėřķǎþ ṁůŧ ʃɛ. Ňœł ɛṽėṅ ṁėł ṁʊşőṅǎŧǎ ʃǎňĵį.',nf:'Ňœł ňǎřį ŧė ŷəłŧǎ ħǎŧ.',st_:{on:'Ǎķþįṽ',back:'Şąṅğįŋłʊ',end:'Ƒįňďő',perm:'Ƒįňďő'},ch:(a,b,x,y)=>`${a} → ${b}: ${x} – ${y}`,badamt:'Ṽǎṅŧő: 1000',dt:d=>`${+d.slice(0,4)}/${+d.slice(5,7)}/${+d.slice(8)}`,sd:d=>`${+d.slice(5,7)}/${+d.slice(8)}`,sep:', ',lp:' (',rp:')'}};
 const LANGS=[['zh','中文','zh-Hant'],['en','English','en'],['tora','Ŧőřǎ','art-x-tora']];
 const LS={get(k){try{return localStorage.getItem('cnb:'+k)}catch{return null}},set(k,v){try{localStorage.setItem('cnb:'+k,v)}catch{}}};
-let lang=LS.get('lang');if(!TX[lang])lang=/^zh/i.test(navigator.language||'zh')?'zh':'en';
+let lang=document.documentElement.dataset.v||LS.get('lang');if(!TX[lang])lang=/^zh/i.test(navigator.language||'zh')?'zh':'en';
 const t=k=>TX[lang][k],li=()=>LANGS.findIndex(l=>l[0]===lang),L3=a=>a[li()]||a[0],cn=c=>L3(CN[c]);
 /* ---------- 狀態 ---------- */
 const snap=JSON.parse($('#snap').textContent);
@@ -235,8 +236,9 @@ const W_='https://xavier71212.github.io/minecraft-world-wiki/',wu=(l,n)=>W_+(l==
 const WK=[['卡諾共和國中央銀行','Central Bank of the Republic of Canal','Ķǎṅǎł Řəşƥůƀřő Ƀæŋķő Çɛṅŧįş'],['參考匯率','Reference exchange rate','Řɛƒėřłʊ Ṽőŧŧǎ Ŧřőķ'],['貨幣兌換','Currency exchange','Ṽǎłůŧ Ŧřőķ'],['法定貨幣','Legal tender','Ŧɛṅɛř Łėğǎł'],['聯合政府第12(A)號決議','United Government Resolution 12(A)','Ůṅįřėğþǎř Řėʒőłłʊ 12(A)']];
 function draw(){
   document.documentElement.lang=LANGS[li()][2];document.title=t('name');
-  $$('[data-t]').forEach(e=>e.textContent=t(e.dataset.t));$('#sub').textContent=t('sub');$('#rsub').textContent=t('rsub');
-  $('#langs').innerHTML=LANGS.map(([k,n,l])=>`<button data-l="${k}" lang="${l}" aria-pressed="${k===lang}">${n}</button>`).join('');
+  $$('[data-t]').forEach(e=>e.textContent=t(e.dataset.t));$$('[data-al]').forEach(e=>e.setAttribute('aria-label',t(e.dataset.al)));$('#sub').textContent=t('sub');$('#rsub').textContent=t('rsub');
+  if(LURL&&location.pathname!==LURL[lang])try{history.replaceState(null,'',LURL[lang]+location.hash)}catch{}
+  $('#langs').innerHTML='<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="10" cy="10" r="8"/><path d="M2 10h16M10 2c5 5 5 11 0 16M10 2c-5 5-5 11 0 16"/></svg>'+LANGS.map(([k,n,l])=>`<button data-l="${k}" lang="${l}" aria-pressed="${k===lang}">${n}</button>`).join('');
   $('#st1').innerHTML=t('st')(T0-START+1,t('dt')(ds(T0)));$('#wk').innerHTML=WK.map(n=>`<a href="${wu(lang,L3(n))}">${E_(L3(n))}</a>`).join('');
   $('#fl').innerHTML=`<a href="${W_}${lang==='zh'?'':lang+'/'}">Minecraft World Wiki</a><a href="https://xavier71212.github.io/canal-reporting-company/">${['卡諾報導公司','Canal Reporting Company','Ķǎṅǎł Ňɛṽŧɔłƒįřṁæ'][li()]}</a>`;
   tick();data()}
